@@ -36,6 +36,9 @@ L'objectiu és tenir en un mateix espai els procediments seguits, les ordres uti
 ```text
 0227_Servei-en-Xarxe/
 ├── README.md
+│
+├──Us de la IA
+│  └──README.md
 │ 
 ├── RA00/
 │   └──UD0
