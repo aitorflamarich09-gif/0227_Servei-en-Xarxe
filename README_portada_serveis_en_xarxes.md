@@ -24,6 +24,7 @@ L'objectiu és tenir en un mateix espai els procediments seguits, les ordres uti
 
 | Resultat / unitat | Contingut | Accés |
 |---|---|---|
+| **RA00 · UD0** | Ubuntu Server: Instalar i configurar un ubuntu server desde 0  | [Obrir la unitat](RA00/UD0/Ubuntu_Server/) |
 | **RA01 · UD2** | Serveis DHCP: configuració de xarxa, servidor Kea i anàlisi amb Wireshark | [Obrir la unitat](RA01/UD2_Serveis_DHCP/) |
 | **RA02 · UD3** | Serveis de noms DNS: consultes, diagnosi i resolució mDNS | [Obrir la unitat](RA02/UD3_Serveis_de_Nom_DNS/) |
 
