@@ -41,18 +41,23 @@ L'objectiu és tenir en un mateix espai els procediments seguits, les ordres uti
 │      └──Ubuntu_Server
 │         └──IMG
 │         └──Flamarich_Aitor_UbuntuServer.md
+│ 
 ├── RA01/
 │   └── UD2_Serveis_DHCP/
 │       └── AA2-Avaluació-Server-DHCP/
 │           └──IMG
 │           └── AA2-Avaluaci-Server-DHCP.md
+│
 └── RA02/
     └── UD3_Serveis_de_Nom_DNS/
         ├── AA1-Diganosi-DNS/
+        │   └──IMG
         │   └── AA1-Diagnosi-DNS.md
-        │           └──IMG
+        │ 
         └── Comandas basicas/
+            └──IMG
             └── README.md
+
 ```
 
 *L'estructura mostra les carpetes i els documents principals identificats en aquest repositori; es poden anar afegint noves activitats a mesura que avanci el curs.*
