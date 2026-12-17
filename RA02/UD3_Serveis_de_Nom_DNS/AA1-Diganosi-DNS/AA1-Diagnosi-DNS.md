@@ -4,7 +4,7 @@
 - **Configuració de xarxa:**
   - **Interfície 1 (`eth0`/`enp0s3`):** mode **NAT** (per tenir sortida a Internet).
   - **Interfície 2 (`eth1`/`enp0s8`):** mode **Adaptador pont (Bridged)** amb la IP estàtica i els paràmetres assignats pel vostre responsable tècnic.
-![](/AA1-Diganosi-DNS/img/Captura%20de%20pantalla%202026-11-05%20183727.png)
+![](img/Captura%20de%20pantalla%202026-11-05%20183727.png)
 
 ### Part A. Diagnosi avançada amb `dig` (Linux/macOS)
 
